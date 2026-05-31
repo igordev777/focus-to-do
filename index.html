@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus To-Do</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+    <section class="card">
+      <h1>Focus To-Do</h1>
+      <p class="subtitle">Organize suas tarefas e mantenha o foco.</p>
+
+      <div class="input-area">
+        <input id="inputTarefa" type="text" placeholder="Digite uma tarefa...">
+        <button id="botaoAdicionar">Adicionar</button>
+      </div>
+
+      <div class="info-area">
+        <span id="contadorTarefas">0 tarefas</span>
+        <button id="botaoLimparConcluidas">Limpar concluídas</button>
+      </div>
+
+      <ul id="listaDeTarefas"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
